@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Hoppe Z21_html</title>
+
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 80%;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+
+        /* Przykład użycia ID */
+        #wyroznienie {
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Zadanie 21 - Identyfikatory (ID)</h2>
+
+<table>
+    <tr>
+        <th>Pojęcie</th>
+        <th>Opis</th>
+    </tr>
+
+    <tr>
+        <td>Co znaczy skrót ID?</td>
+        <td>ID oznacza "identyfikator" (ang. Identifier).</td>
+    </tr>
+
+    <tr>
+        <td>Jaki jest cel stosowania ID?</td>
+        <td>Celem stosowania ID jest jednoznaczne oznaczenie konkretnego elementu na stronie, aby można było nadać mu unikalny styl lub odwołać się do niego.</td>
+    </tr>
+
+    <tr>
+        <td>Jakie jest znaczenie znaku #?</td>
+        <td>Znak # w CSS oznacza odwołanie do identyfikatora (ID).</td>
+    </tr>
+
+    <tr>
+        <td>Jak następuje wywołanie ID (wraz z wytłumaczeniem)?</td>
+        <td>
+            ID definiujemy w CSS jako #nazwa, a w HTML używamy atrybutu id="nazwa".<br><br>
+            Przykład:<br>
+            #przyklad { color: red; }<br>
+            &lt;p id="przyklad"&gt;Tekst&lt;/p&gt;
+        </td>
+    </tr>
+
+    <tr>
+        <td>Uwagi na temat stosowania ID</td>
+        <td>
+            <ul>
+                <li>ID może wystąpić tylko raz na stronie.</li>
+                <li>Nie powinno się używać tego samego ID dla wielu elementów.</li>
+                <li>Jeśli element może się powtarzać, lepiej użyć klasy (class).</li>
+            </ul>
+        </td>
+    </tr>
+</table>
+
+<p id="wyroznienie">Przykładowy tekst wykorzystujący ID.</p>
+
+</body>
+</html>
+
+<!-- Jakub Hoppe 1KP -->
